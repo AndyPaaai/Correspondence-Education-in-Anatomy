@@ -5,8 +5,8 @@ This repository contains the R analysis code and supplementary materials for the
 ## Contents
 
 - `src/code.R`: R script used for cleaning the Scopus dataset, normalizing country names, and conducting the scientometric and bibliometric analysis (including Gini coefficient, Lorenz curve, and income group distribution).
-- `Supplementary Material 1.docx`: Supplementary document containing additional details and tables for the correspondence.
-- `Supplementary Material 2.csv`: Processed dataset and supplementary information.
+- `Supplementary Material 1.docx`: The Scopus search strategy and terms used for this study.
+- `Supplementary Material 2.csv`: Metadata of the articles retrieved from the Scopus search.
 
 ## Overview of the Analysis
 
