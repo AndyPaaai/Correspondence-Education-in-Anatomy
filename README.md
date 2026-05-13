@@ -1,6 +1,6 @@
 # Global Inequalities in Anatomy-Related Medical Education Research
 
-This repository contains the R analysis code and supplementary materials for the correspondence: **"Global inequalities in anatomy-related medical education research"**.
+This repository contains the R analysis code and supplementary materials for the correspondence: **"Anatomy Education Is Global, but Its Evidence Base Is Not"**.
 
 ## Contents
 
